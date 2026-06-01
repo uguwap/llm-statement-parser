@@ -96,22 +96,7 @@ python -m app.cli verify "logs/run_имя" -x "output/имя.xlsx"
 | `generic_only` | Один проход LLM по батчам (legacy) |
 | `structured_only` | Только плагины; при неизвестном layout — предупреждение + fallback LLM |
 
-## Финальные артефакты (settlement)
 
-См. [output/README.md](output/README.md): `ООО_Аврора_т_банк.xlsx`, `Ответ_29-КП_Тбанк.xlsx`.
 
-## Тесты
 
-```powershell
-python -m pytest tests/ -q
-```
 
-## Безопасность
-
-- Секреты только в `.env.local` (в `.gitignore`).
-- В репозитории — только `.env.example` с пустым `LLM_API_KEY`.
-- ClickHouse и прочие креды **не относятся** к этому сервису.
-
-## Задача в monorepo
-
-`tasks/Активные задачи/01-06 Local LLM statement parser — сканы в Excel.md`
