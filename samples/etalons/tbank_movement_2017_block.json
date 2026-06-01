@@ -1,0 +1,24 @@
+{
+  "id": "tbank_movement_2017_block",
+  "match": "Тинькофф",
+  "description": "17 операций со скрина, стр.1, сен 2017 – янв 2018",
+  "operations": [
+    {"date": "27.09.2017", "amount": "59.00", "side": "debit", "keyword": "sms"},
+    {"date": "27.09.2017", "amount": "590.00", "side": "debit", "keyword": "обслуж"},
+    {"date": "27.09.2017", "amount": "69.76", "side": "debit", "keyword": "страх"},
+    {"date": "22.10.2017", "amount": "590.00", "side": "debit", "keyword": "штраф"},
+    {"date": "26.10.2017", "amount": "8700.00", "side": "credit", "keyword": "пополн"},
+    {"date": "27.10.2017", "amount": "256.32", "side": "debit", "keyword": "процент"},
+    {"date": "27.10.2017", "amount": "59.00", "side": "debit", "keyword": "sms"},
+    {"date": "27.10.2017", "amount": "1.01", "side": "debit", "keyword": "страх"},
+    {"date": "20.11.2017", "amount": "200.00", "side": "credit", "keyword": "пополн"},
+    {"date": "27.11.2017", "amount": "2.72", "side": "debit", "keyword": "процент"},
+    {"date": "27.11.2017", "amount": "59.00", "side": "debit", "keyword": "sms"},
+    {"date": "15.12.2017", "amount": "260.00", "side": "debit", "keyword": "avtomoyka"},
+    {"date": "18.12.2017", "amount": "19000.00", "side": "debit", "keyword": "magazin"},
+    {"date": "27.12.2017", "amount": "59.00", "side": "debit", "keyword": "sms"},
+    {"date": "27.12.2017", "amount": "171.72", "side": "debit", "keyword": "страх"},
+    {"date": "20.01.2018", "amount": "1500.00", "side": "credit", "keyword": "пополн"},
+    {"date": "27.01.2018", "amount": "59.00", "side": "debit", "keyword": "sms"}
+  ]
+}

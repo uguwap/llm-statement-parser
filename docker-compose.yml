@@ -1,0 +1,11 @@
+services:
+  statement-parser:
+    build: .
+    env_file:
+      - .env.local
+    volumes:
+      - ./inbox:/app/inbox
+      - ./output:/app/output
+      - ./logs:/app/logs
+      - ./samples:/app/samples
+    working_dir: /app

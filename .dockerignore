@@ -1,0 +1,10 @@
+.venv
+venv
+__pycache__
+.pytest_cache
+.git
+.env.local
+logs
+output/*.xlsx
+*.pdf
+.cursor
